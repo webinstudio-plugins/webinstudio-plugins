@@ -5,6 +5,7 @@
 [![Webin AI Config Scanner](https://img.shields.io/badge/Try_Live-100%25_Browser_Local_Scanner-2563eb?style=for-the-badge)](https://webinstudio-plugins.github.io/webin-studio-products/scanner.html)
 [![x402 v2.6.0 MCP Gateway](https://img.shields.io/badge/x402_v2.6.0-39_APIs_%C2%B7_19_MCP_Tools_%C2%B7_136%2F136_x402scan-0ea5e9?style=for-the-badge)](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/)
 [![3-in-1 Pro Bundle](https://img.shields.io/badge/AI_Security_Suite_3--in--1-$49_Lifetime_(Save_$38)-16a34a?style=for-the-badge)](https://buy.polar.sh/polar_cl_wFPg8AlTCi75rNNyMqmluSwyBOwpLeiTmMN6o0oCPlp)
+[![MCPize Dual-Rail Store](https://img.shields.io/badge/MCPize_1--Click-Free_50%2Fmo_%C2%B7_%249%2Fmo_Stripe_%2B_x402-7c3aed?style=for-the-badge)](https://mcpize.com/mcp/webin-intelligence-security-suite)
 
 ---
 
@@ -26,7 +27,7 @@ Paste any `mcp.json`, `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, or `.cursorignor
 |---|---|---|---|
 | **[Webin MCP Guard](https://github.com/webinstudio-plugins/webin-mcp-guard)** | `mcp.json` / `.mcp.json` secrets, shell flags & LLM token bloat | `npx github:webinstudio-plugins/webin-mcp-guard`<br>`uses: webinstudio-plugins/webin-mcp-guard@v1` | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=webin-studio.webin-mcp-guard) · [Pro ($29)](https://buy.polar.sh/polar_cl_F4OL9JsOeBCUx5C12rX39E6rtABakB5QuoEPn0oB9b0) |
 | **[Webin AgentRules Guard](https://github.com/webinstudio-plugins/webin-agent-rules-guard)** | `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, `SKILL.md` invisible Unicode & prompt injection | `npx github:webinstudio-plugins/webin-agent-rules-guard`<br>`uses: webinstudio-plugins/webin-agent-rules-guard@v1` | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=webin-studio.webin-agent-rules-guard) · [Pro ($29)](https://buy.polar.sh/polar_cl_OBsPMwzGGaSoEtEifBAFsbfSSKu5Pm7IHC9CD3zvTx2) |
-| **[Webin AI Ignore & Env Leak Guard](https://github.com/webinstudio-plugins/webin-ai-ignore-guard)** | `.cursorignore`, `.claudeignore`, `.aiignore`, `.env` & 29+ secret patterns | `npx github:webinstudio-plugins/webin-ai-ignore-guard`<br>`uses: webinstudio-plugins/webin-ai-ignore-guard@v1` | [Direct `.vsix` + Portal](https://webinstudio-plugins.github.io/webin-studio-products/#ai-ignore-guard) · [Pro ($29)](https://buy.polar.sh/polar_cl_0g9MlWAQZ5mzpJSMwdy9Q5JqF067i3Ljxpiqy2CxeBy) |
+| **[Webin AI Ignore & Env Leak Guard](https://github.com/webinstudio-plugins/webin-ai-ignore-guard)** | `.cursorignore`, `.claudeignore`, `.aiignore`, `.env` & 29+ secret patterns | `npx github:webinstudio-plugins/webin-ai-ignore-guard`<br>`uses: webinstudio-plugins/webin-ai-ignore-guard@v1` | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=webin-studio.webin-ai-ignore-guard) · [Pro ($29)](https://buy.polar.sh/polar_cl_0g9MlWAQZ5mzpJSMwdy9Q5JqF067i3Ljxpiqy2CxeBy) |
 
 > **Best Value:** **[Webin AI Security Suite — Complete 3-in-1 Lifetime Bundle ($49, Save $38 / 44% Off)](https://buy.polar.sh/polar_cl_wFPg8AlTCi75rNNyMqmluSwyBOwpLeiTmMN6o0oCPlp)** — single checkout automatically issues all 3 Pro license keys (`WEBIN_MCP_` + `WEBIN_ARG_` + `WEBIN_AIGUARD_`, 3 activations each, zero recurring subscription).
 
@@ -47,7 +48,8 @@ Paste any `mcp.json`, `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, or `.cursorignor
 | **Dev, Supply-Chain & Compliance (9 APIs)** | `/v1/osv-vuln-lookup` (`$0.002`), `/v1/github-release-pulse` (`$0.002`), `/v1/sec-ofac-compliance` (`$0.005`), `/v1/json-repair-validate` (`$0.005`), `/v1/cron-schedule-explain` (`$0.005`), `/v1/markdown-table-to-json` (`$0.005`), `/v1/github-repo-intel` (`$0.01`), `/v1/package-risk-brief` (`$0.01`), `/v1/dependency-manifest-audit` (`$0.01`) | `$0.002–$0.01` |
 | **Free Discovery & Previews** | `list_gateway_capabilities` + `webin_free_sample` (all 39 datasets), 39 `/v1/preview/*` routes, `/.well-known/x402.json`, `/.well-known/mcp.json`, `/llms.txt`, `/openapi.json` | **Free (`$0`)** |
 
-- **Indexed On:** **Official MCP Registry `2.6.0`** (`io.github.webinstudio-plugins/x402-intelligence-gateway`), **Glama (Grade A · 19 Tools)**, **x402scan (`136/136`)**, and **Coinbase Bazaar Draft 2020-12** · **Live Base Mainnet USDC Settlement Verified**
+- **1-Click Claude / Cursor Install (Stripe & x402):** **[MCPize Storefront](https://mcpize.com/mcp/webin-intelligence-security-suite)** (`Free 50 req/mo` · `Pro $9/mo` · `Base Mainnet USDC x402` · 19 Tools, [repo](https://github.com/webinstudio-plugins/webin-mcpize-intel-server))
+- **Indexed On:** **PayAPI Market (`39/39` accepted, `0%` fee)**, **Official MCP Registry `2.6.0`** (`io.github.webinstudio-plugins/x402-intelligence-gateway`), **Glama (Grade A · 19 Tools)**, **x402scan (`136/136`)**, and **Coinbase Bazaar Draft 2020-12** · **Live Base Mainnet USDC Settlement Verified**
 - **Interactive 39-API Playground:** `https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/`
 - **Remote MCP Endpoint (Streamable HTTP):** `https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp`
 
