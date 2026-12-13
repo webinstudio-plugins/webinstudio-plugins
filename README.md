@@ -1,9 +1,9 @@
 # Webin Studio (`웹인스튜디오`)
 
-**Offline-first AI Coding Security Tools, Zero-Cold-Start x402 v2.5.0 MCP Infrastructure & Developer Plugins.**
+**Offline-first AI Coding Security Tools, Zero-Cold-Start x402 v2.6.0 MCP Infrastructure & Developer Plugins.**
 
 [![Webin AI Config Scanner](https://img.shields.io/badge/Try_Live-100%25_Browser_Local_Scanner-2563eb?style=for-the-badge)](https://webinstudio-plugins.github.io/webin-studio-products/scanner.html)
-[![x402 v2.5.0 MCP Gateway](https://img.shields.io/badge/x402_v2.5.0-29_APIs_%C2%B7_17_MCP_Tools_%C2%B7_106%2F106_x402scan-0ea5e9?style=for-the-badge)](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/)
+[![x402 v2.6.0 MCP Gateway](https://img.shields.io/badge/x402_v2.6.0-39_APIs_%C2%B7_19_MCP_Tools_%C2%B7_136%2F136_x402scan-0ea5e9?style=for-the-badge)](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/)
 [![3-in-1 Pro Bundle](https://img.shields.io/badge/AI_Security_Suite_3--in--1-$49_Lifetime_(Save_$38)-16a34a?style=for-the-badge)](https://buy.polar.sh/polar_cl_wFPg8AlTCi75rNNyMqmluSwyBOwpLeiTmMN6o0oCPlp)
 
 ---
@@ -32,23 +32,23 @@ Paste any `mcp.json`, `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, or `.cursorignor
 
 ---
 
-## Live Remote x402 v2.5.0 MCP Infrastructure (`$0` Free Previews + Base Mainnet USDC)
+## Live Remote x402 v2.6.0 MCP Infrastructure (`$0` Free Previews + Live Base Mainnet USDC Verified)
 
 [![Glama Score](https://glama.ai/mcp/servers/webinstudio-plugins/webin-x402-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/servers/webinstudio-plugins/webin-x402-mcp-gateway)
 
-**[Webin x402 Paid MCP Intelligence Gateway (`v2.5.0`)](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway)** — Cloudflare Workers Streamable HTTP & Zero-Dep Stdio MCP Server: **`29` Paid Base Mainnet USDC APIs (`$0.001–$0.04`) · `29` Free Previews · `17` Grade-A MCP Tools (2 Free + 15 Paid) · `106/106` x402scan · Coinbase Bazaar Draft 2020-12 Compliant**.
+**[Webin x402 Paid MCP Intelligence Gateway (`v2.6.0`)](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway)** — Cloudflare Workers Streamable HTTP & Zero-Dep Stdio MCP Server: **`39` Paid Base Mainnet USDC APIs (`$0.001–$0.04`) · `39` Free Previews · `19` Grade-A MCP Tools (2 Free + 17 Paid) · `136/136` x402scan · Official MCP Registry `2.6.0` · Coinbase Bazaar Draft 2020-12 Compliant · Live Base Mainnet USDC Settlement Verified**.
 
-| Gateway Layer | Specs & Flagship Endpoints (`v2.5.0`) | Pricing (Base USDC) |
+| Gateway Layer | Specs & Flagship Endpoints (`v2.6.0`) | Pricing (Base USDC) |
 |---|---|---|
-| **x402 Paid MCP Gateway `v2.5.0`** | **29 Paid Base USDC APIs (`$0.001–$0.04`) · 29 Free Previews · 17 Grade-A MCP Tools · 106/106 x402scan · Coinbase Bazaar Draft 2020-12** | `$0.001–$0.04` / call |
-| **Onchain & Market (7 APIs)** | `/v1/crypto-news-digest` (`$0.001`), `/v1/evm-wallet-gas-intel` (`$0.002`), `/v1/fx-stablecoin-rates` (`$0.002`), `/v1/crypto-funding-pulse` (`$0.003`), `/v1/token-risk-verdict` (`$0.005`), `/v1/ai-mcp-intel` (`$0.02`), `/v1/kr-corporate-signals` (`$0.04`) | `$0.001–$0.04` |
-| **Web & Data Enrichment (8 APIs)** | `/v1/email-verify` (`$0.002`), `/v1/weather-alerts` (`$0.002`), `/v1/url-to-markdown` (`$0.002`), `/v1/domain-whois-rdap` (`$0.005`), `/v1/domain-security-audit` (`$0.005`), `/v1/robots-llms-audit` (`$0.01`), `/v1/http-headers-audit` (`$0.01`), `/v1/saas-pricing` (`$0.03`) | `$0.002–$0.03` |
+| **x402 Paid MCP Gateway `v2.6.0`** | **39 Paid Base USDC APIs (`$0.001–$0.04`) · 39 Free Previews · 19 Grade-A MCP Tools · 136/136 x402scan · Official MCP Registry `2.6.0` · Live Base Mainnet USDC Verified** | `$0.001–$0.04` / call |
+| **Onchain, DeFi, Prediction & Market (12 APIs)** | `/v1/ens-basename-resolve` (`$0.001`), `/v1/crypto-news-digest` (`$0.001`), `/v1/evm-wallet-gas-intel` (`$0.002`), `/v1/evm-tx-receipt-decode` (`$0.002`), `/v1/solana-wallet-intel` (`$0.002`), `/v1/fx-stablecoin-rates` (`$0.002`), `/v1/crypto-funding-pulse` (`$0.003`), `/v1/defi-yield-tvl` (`$0.003`), `/v1/token-risk-verdict` (`$0.005`), `/v1/prediction-market-odds` (`$0.005`), `/v1/ai-mcp-intel` (`$0.02`), `/v1/kr-corporate-signals` (`$0.04`) | `$0.001–$0.04` |
+| **Web, Research & Data Enrichment (11 APIs)** | `/v1/email-verify` (`$0.002`), `/v1/weather-alerts` (`$0.002`), `/v1/url-to-markdown` (`$0.002`), `/v1/ip-asn-threat-intel` (`$0.002`), `/v1/tech-research-search` (`$0.003`), `/v1/web-batch-extract` (`$0.005`), `/v1/domain-whois-rdap` (`$0.005`), `/v1/domain-security-audit` (`$0.005`), `/v1/robots-llms-audit` (`$0.01`), `/v1/http-headers-audit` (`$0.01`), `/v1/saas-pricing` (`$0.03`) | `$0.002–$0.03` |
 | **AI Security & Guardrails (7 APIs, `<1ms`)** | `/v1/prompt-injection-scan`, `/v1/pii-secret-redact`, `/v1/sql-safety-lint`, `/v1/jwt-inspect-audit`, `/v1/url-safety-check` (`$0.005`), `/v1/mcp-config-audit`, `/v1/regex-redos-audit` (`$0.01`) | `$0.005–$0.01` |
-| **Dev & Compliance (7 APIs)** | `/v1/sec-ofac-compliance` (`$0.005`), `/v1/json-repair-validate` (`$0.005`), `/v1/cron-schedule-explain` (`$0.005`), `/v1/markdown-table-to-json` (`$0.005`), `/v1/github-repo-intel` (`$0.01`), `/v1/package-risk-brief` (`$0.01`), `/v1/dependency-manifest-audit` (`$0.01`) | `$0.005–$0.01` |
-| **Free Discovery & Previews** | `list_gateway_capabilities` + `webin_free_sample` (all 29 datasets), 29 `/v1/preview/*` routes, `/.well-known/x402.json`, `/.well-known/mcp.json`, `/llms.txt`, `/openapi.json` | **Free (`$0`)** |
+| **Dev, Supply-Chain & Compliance (9 APIs)** | `/v1/osv-vuln-lookup` (`$0.002`), `/v1/github-release-pulse` (`$0.002`), `/v1/sec-ofac-compliance` (`$0.005`), `/v1/json-repair-validate` (`$0.005`), `/v1/cron-schedule-explain` (`$0.005`), `/v1/markdown-table-to-json` (`$0.005`), `/v1/github-repo-intel` (`$0.01`), `/v1/package-risk-brief` (`$0.01`), `/v1/dependency-manifest-audit` (`$0.01`) | `$0.002–$0.01` |
+| **Free Discovery & Previews** | `list_gateway_capabilities` + `webin_free_sample` (all 39 datasets), 39 `/v1/preview/*` routes, `/.well-known/x402.json`, `/.well-known/mcp.json`, `/llms.txt`, `/openapi.json` | **Free (`$0`)** |
 
-- **Indexed On:** **Official MCP Registry** (`io.github.webinstudio-plugins/x402-intelligence-gateway`), **Glama (Grade A · 17 Tools)**, **x402scan (`106/106`)**, and **Coinbase Bazaar Draft 2020-12**
-- **Interactive 29-API Playground:** `https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/`
+- **Indexed On:** **Official MCP Registry `2.6.0`** (`io.github.webinstudio-plugins/x402-intelligence-gateway`), **Glama (Grade A · 19 Tools)**, **x402scan (`136/136`)**, and **Coinbase Bazaar Draft 2020-12** · **Live Base Mainnet USDC Settlement Verified**
+- **Interactive 39-API Playground:** `https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/`
 - **Remote MCP Endpoint (Streamable HTTP):** `https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp`
 
 ---
