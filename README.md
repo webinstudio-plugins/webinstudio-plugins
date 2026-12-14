@@ -3,9 +3,11 @@
 **Offline-first AI Coding Security Tools, Zero-Cold-Start x402 v2.6.1 MCP Infrastructure & Developer Plugins.**
 
 [![Webin AI Config Scanner](https://img.shields.io/badge/Try_Live-100%25_Browser_Local_Scanner-2563eb?style=for-the-badge)](https://webinstudio-plugins.github.io/webin-studio-products/scanner.html)
+[![Pro API Key $19/mo](https://img.shields.io/badge/All_39_APIs_Pro_Key-%2419%2Fmo_Credit_Card_(Polar.sh)-f59e0b?style=for-the-badge)](https://buy.polar.sh/polar_cl_97McTbxJFyqKeW2kDPBGeaOxA2OtVDEKLjIZ00KV52K)
 [![MCPize Dual-Rail Store](https://img.shields.io/badge/MCPize_1--Click-Free_50%2Fmo_%C2%B7_%249%2Fmo_Stripe_%2B_x402-7c3aed?style=for-the-badge)](https://mcpize.com/mcp/webin-intelligence-security-suite)
-[![x402 v2.6.1 MCP Gateway](https://img.shields.io/badge/x402_v2.6.1-39_APIs_%C2%B7_28%2B_PayAPI_Verified_%C2%B7_136%2F136_x402scan-0ea5e9?style=for-the-badge)](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/)
+[![x402 v2.7.0 MCP Gateway](https://img.shields.io/badge/x402_v2.7.0-39_APIs_%C2%B7_Polymarket_Arb_%C2%B7_28%2B_PayAPI_Verified-0ea5e9?style=for-the-badge)](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/)
 [![3-in-1 Pro Bundle](https://img.shields.io/badge/AI_Security_Suite_3--in--1-$49_Lifetime_(Save_$38)-16a34a?style=for-the-badge)](https://buy.polar.sh/polar_cl_wFPg8AlTCi75rNNyMqmluSwyBOwpLeiTmMN6o0oCPlp)
+[![Claude/Cursor Starter Kits](https://img.shields.io/badge/Starter_Kits-Claude_%C2%B7_Cursor_%C2%B7_LangGraph_%C2%B7_CrewAI-111827?style=for-the-badge)](https://github.com/webinstudio-plugins/webin-mcp-starter-kits)
 
 ---
 
