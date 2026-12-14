@@ -1,38 +1,41 @@
 # Webin Studio (`웹인스튜디오`)
 
-**Flagship SEC EDGAR Form 4 / 13F / GAAP API, Korea KRX Foreign Flow, Orderbook VWAP Arbitrage, Offline-First AI Security & Zero-Cold-Start x402 `v2.9.0` MCP Infrastructure.**
+**58 Live Edge APIs Across 3 Gateways — Flagship SEC EDGAR Form 4 / 13F / GAAP, US FDA Biotech Catalysts, Korea KRX Foreign Flow, Orderbook VWAP Arbitrage, Offline-First AI Security & `4/4` Official MCP Registry Servers.**
 
 [![Flagship SEC EDGAR API](https://img.shields.io/badge/Flagship_API-SEC_EDGAR_Form_4_%C2%B7_13F_%C2%B7_GAAP-10b981?style=for-the-badge)](https://rapidapi.com/webinstudio-plugins-webinstudio-plugins-default/api/sec-edgar-insider-trading-13f-gaap-financials)
-[![RapidAPI Hub 6 Storefronts](https://img.shields.io/badge/RapidAPI_Hub-6_Live_Storefronts-0055da?style=for-the-badge)](https://rapidapi.com/webinstudio-plugins-webinstudio-plugins-default/api/sec-edgar-insider-trading-13f-gaap-financials)
-[![All-Access Pro Key $19/mo](https://img.shields.io/badge/All--Access_Pro_Key-%2419%2Fmo_(52_APIs_%C2%B7_Both_Gateways)-6366f1?style=for-the-badge)](https://buy.polar.sh/polar_cl_97McTbxJFyqKeW2kDPBGeaOxA2OtVDEKLjIZ00KV52K)
-[![Zyla 15 Listings](https://img.shields.io/badge/Zyla_API_Hub-15_Public_Listings-0ea5e9?style=for-the-badge)](https://webinstudio-plugins.github.io/webin-studio-products/)
-[![Zero.xyz 54 Live](https://img.shields.io/badge/Zero.xyz-54_Live_x402_Endpoints-111827?style=for-the-badge)](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/)
+[![Flagship US FDA Biotech API](https://img.shields.io/badge/Flagship_API-US_FDA_%C2%B7_ClinicalTrials_v2-0284c7?style=for-the-badge)](https://rapidapi.com/webinstudio-plugins-webinstudio-plugins-default/api/us-fda-drug-approvals-safety-clinicaltrials-api)
+[![RapidAPI Hub 7 Storefronts](https://img.shields.io/badge/RapidAPI_Hub-7_Live_Storefronts-0055da?style=for-the-badge)](https://rapidapi.com/webinstudio-plugins-webinstudio-plugins-default/api/us-fda-drug-approvals-safety-clinicaltrials-api)
+[![All-Access Pro Key $19/mo](https://img.shields.io/badge/All--Access_Pro_Key-%2419%2Fmo_(58_APIs_%C2%B7_All_3_Gateways)-6366f1?style=for-the-badge)](https://buy.polar.sh/polar_cl_97McTbxJFyqKeW2kDPBGeaOxA2OtVDEKLjIZ00KV52K)
+[![Official MCP Registry 4/4](https://img.shields.io/badge/Official_MCP_Registry-4%2F4_Live_Servers-111827?style=for-the-badge)](https://registry.modelcontextprotocol.io/v0/servers?search=webinstudio)
+[![MCPize 3 Storefronts](https://img.shields.io/badge/MCPize-3_Live_MCP_Storefronts-7c3aed?style=for-the-badge)](https://mcpize.com/mcp/sec-edgar-insider-13f-gaap)
+[![Zero.xyz 62 Live](https://img.shields.io/badge/Zero.xyz-62_Live_x402_Endpoints-0ea5e9?style=for-the-badge)](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/)
 [![Live <2ms Guardrail Firewall](https://img.shields.io/badge/Try_Live-Guardrail_Firewall_(%3C2ms)-ef4444?style=for-the-badge)](https://webinstudio-plugins.github.io/webin-studio-products/guardrail.html)
 [![Live Polymarket x Kalshi Arb Radar](https://img.shields.io/badge/Try_Live-Polymarket_%C3%97_Kalshi_Arb_Radar-f59e0b?style=for-the-badge)](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html)
-[![MCPize Dual-Rail Store](https://img.shields.io/badge/MCPize_21_Tools-%240_%C2%B7_%249_%C2%B7_%2429_%C2%B7_%2479%2Fmo_%2B_USDC-7c3aed?style=for-the-badge)](https://mcpize.com/mcp/webin-intelligence-security-suite)
 [![3-in-1 Pro Bundle](https://img.shields.io/badge/AI_Security_Suite_3--in--1-$49_Lifetime_(Save_$38)-16a34a?style=for-the-badge)](https://buy.polar.sh/polar_cl_wFPg8AlTCi75rNNyMqmluSwyBOwpLeiTmMN6o0oCPlp)
 
 ---
 
-## 3 Runnable Open-Source Quant Starter Bots (Zero `pip install` · Zero Signup Preview Mode)
+## 4 Runnable Open-Source Quant & Biotech Starter Bots (Zero `pip install` · Zero Signup Preview Mode)
 
-Stdlib-only Python 3.9+ CLIs with CI-verified tests that work out-of-the-box in **2 seconds with zero API key**, and auto-switch to full uncapped datasets when `WEBIN_API_KEY` (Polar `$19/mo` All-Access) or `RAPIDAPI_KEY` is set:
+Stdlib-only Python 3.9+ CLIs with CI-verified tests that work out-of-the-box in **2 seconds with zero API key**, and auto-switch to full uncapped datasets across all **58 paid APIs** when `WEBIN_API_KEY` ([Polar `$19/mo` All-Access](https://buy.polar.sh/polar_cl_97McTbxJFyqKeW2kDPBGeaOxA2OtVDEKLjIZ00KV52K)) or `RAPIDAPI_KEY` is set:
 
-| Starter Repo (MIT · CI Green) | Copy-Paste 2-Second Command | Powered By |
+| Starter Bot (MIT · CI Green) | Copy-Paste 2-Second Command | Powered By |
 | :--- | :--- | :--- |
-| **[`sec-13f-insider-tracker`](https://github.com/webinstudio-plugins/sec-13f-insider-tracker)** | `python sec_tracker.py insiders TSLA`<br>`python sec_tracker.py 13f berkshire`<br>`python sec_tracker.py watch --tickers TSLA,NVDA,AAPL` | Standalone SEC EDGAR API (`v1.0.0` · RapidAPI #6 · Zero.xyz) |
+| **[`sec-13f-insider-tracker`](https://github.com/webinstudio-plugins/sec-13f-insider-tracker)** | `python sec_tracker.py insiders TSLA`<br>`python sec_tracker.py 13f berkshire`<br>`python sec_tracker.py watch --tickers TSLA,NVDA,AAPL` | Standalone SEC EDGAR API (`v1.0.0` · RapidAPI #6 · MCPize #2 · Official MCP Registry) |
+| **[`fda-biotech-catalyst-tracker`](https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/fda-biotech-catalyst-tracker)** | `python fda_tracker.py catalysts --months 6 --phase PHASE3`<br>`python fda_tracker.py adverse semaglutide --serious-only`<br>`python fda_tracker.py label Ozempic` | Standalone US FDA & ClinicalTrials.gov v2 API (`v1.0.0` · RapidAPI #7 · MCPize #3 · Official MCP Registry) |
 | **[`krx-foreign-flow-screener`](https://github.com/webinstudio-plugins/krx-foreign-flow-screener)** | `python krx_screener.py flow 005930`<br>`python krx_screener.py --lang ko flow SK하이닉스`<br>`python krx_screener.py scan --tickers 005930,000660,005380,035420` | Gateway `v2.9.0` Korea KRX v2 (`/v1/kr/*` · RapidAPI #2) |
 | **[`polymarket-kalshi-orderbook-arb`](https://github.com/webinstudio-plugins/polymarket-kalshi-orderbook-arb)** | `python arb_scanner.py scan`<br>`python arb_scanner.py search bitcoin`<br>`python arb_scanner.py funding BTC` | Gateway `v2.9.0` Orderbook VWAP Arb & 4-Venue Funding (RapidAPI #1) |
 
 ---
 
-## 6 Live RapidAPI Hub Credit-Card Storefronts · 15 Zyla Listings · 54 Zero.xyz Endpoints
+## 7 Live RapidAPI Hub Storefronts · 3 MCPize Servers · 15 Zyla Listings · 62 Zero.xyz Endpoints
 
-Subscribe in 30 seconds with a credit card on **RapidAPI Hub (`6/6 PUBLIC LIVE`)**, **Zyla API Hub (`15` public listings)**, **API.market**, **MCPize (`21` MCP Tools, `$0/$9/$29/$79`)**, unlock **BOTH gateways (`52` paid APIs total)** with one **[Polar `$19/mo` All-Access Pro Key](https://buy.polar.sh/polar_cl_97McTbxJFyqKeW2kDPBGeaOxA2OtVDEKLjIZ00KV52K)**, or pay per call via **Base Mainnet USDC (`x402 v2`)**:
+Subscribe in 30 seconds with a credit card on **RapidAPI Hub (`7/7 PUBLIC LIVE`)**, **MCPize (`3` Live Storefronts)**, **MCP Marketplace (`Approved 8.0`)**, **Zyla API Hub (`15` public listings)**, **API.market**, unlock **ALL 3 gateways (`58` paid edge APIs total)** with one **[Polar `$19/mo` All-Access Pro Key](https://buy.polar.sh/polar_cl_97McTbxJFyqKeW2kDPBGeaOxA2OtVDEKLjIZ00KV52K)**, or pay per call via **Base Mainnet USDC (`x402 v2`)**:
 
 | # | Live RapidAPI Hub Storefront | Plans (Credit Card) | Live Demo / Core Coverage |
 | :-: | :--- | :---: | :--- |
-| **★6** | **[SEC EDGAR Insider Trading, 13F & GAAP Financials (Flagship)](https://rapidapi.com/webinstudio-plugins-webinstudio-plugins-default/api/sec-edgar-insider-trading-13f-gaap-financials)** | **`$0 / $29 / $79 / $199`** | Real-time Form 4 XML insider buys/sales & cluster signals, 30-manager 13F-HR QoQ diffs, multi-year XBRL GAAP financials & 4,400+ company screener · [Zero-Signup TSLA Preview](https://webinstudio-sec-edgar-api.thenthenthen.workers.dev/v1/preview/sec/insider-trades?ticker=TSLA) · [Starter Bot](https://github.com/webinstudio-plugins/sec-13f-insider-tracker) |
+| **★6** | **[SEC EDGAR Insider Trading, 13F & GAAP Financials (Flagship)](https://rapidapi.com/webinstudio-plugins-webinstudio-plugins-default/api/sec-edgar-insider-trading-13f-gaap-financials)** | **`$0 / $29 / $79 / $199`** | Real-time Form 4 XML insider buys/sales & cluster signals, 30-manager 13F-HR QoQ diffs, multi-year XBRL GAAP financials & 4,400+ screener · [Zero-Signup TSLA Preview](https://webinstudio-sec-edgar-api.thenthenthen.workers.dev/v1/preview/sec/insider-trades?ticker=TSLA) · [MCPize #2 (`$0/$19/$49/$149`)](https://mcpize.com/mcp/sec-edgar-insider-13f-gaap) |
+| **★7** | **[US FDA Drug Approvals, Safety & ClinicalTrials API (Flagship)](https://rapidapi.com/webinstudio-plugins-webinstudio-plugins-default/api/us-fda-drug-approvals-safety-clinicaltrials-api)** | **`$0 · Paid Tiers`** | ClinicalTrials.gov v2 Phase 2/3 biotech catalyst calendar, Drugs@FDA NDA/BLA approvals, FAERS serious ratios, Class I recalls & SPL boxed warnings · [Free Catalyst Preview](https://webinstudio-fda-clinical-api.thenthenthen.workers.dev/v1/preview/fda/catalyst-calendar?monthsAhead=6&phase=PHASE3) · [MCPize #3](https://mcpize.com/mcp/us-fda-clinical-trials-biotech-mcp) |
 | 1 | **[Prediction Market Arbitrage & Perp Funding (`v2.9`)](https://rapidapi.com/webinstudioplugins/api/prediction-market-arbitrage-perp-funding)** | `$0 / $19 / $79 / $199` | Live `/v1/prediction-arb-live` Polymarket × Kalshi orderbook VWAP net-edge (`$100/$1,000` clips) + 4-venue 235-perp funding (HL/OKX/dYdX/Bybit) · [Live Radar](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html) |
 | 2 | **[Korea KRX KOSCOM & Asia Financial Intel (`v2.9`)](https://rapidapi.com/webinstudioplugins/api/korea-krx-koscom-asia-financial-intel)** | `$0 / $29 / $99 / $249` | Bilingual EN/KO 2,700+ KOSPI/KOSDAQ `/v1/kr/investor-flow` (20D/60D Foreign & Inst `수급`), `/v1/kr/quote`, `/v1/kr/financials`, `/v1/kr/ohlcv`, DART & 160+ FX |
 | 3 | **[AI Agent Security & Prompt Firewall](https://rapidapi.com/webinstudioplugins/api/ai-agent-security-prompt-firewall)** | `$0 / $15 / $49 / $149` | `<2ms` prompt injection, `U+E0000` Unicode tag decoder, 38+ secret/PII redactor, SSRF, SQL, JWT, MCP & ReDoS · [Live Firewall](https://webinstudio-plugins.github.io/webin-studio-products/guardrail.html) |
@@ -65,15 +68,16 @@ Subscribe in 30 seconds with a credit card on **RapidAPI Hub (`6/6 PUBLIC LIVE`)
 
 ---
 
-## Live Production Gateways & Remote MCP Infrastructure (`52` Paid APIs · `HOL Verified`)
+## Live Production Gateways & `4/4` Official MCP Registry Infrastructure (`58` Paid APIs · `HOL Verified`)
 
 [![Glama Score](https://glama.ai/mcp/servers/webinstudio-plugins/webin-x402-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/servers/webinstudio-plugins/webin-x402-mcp-gateway)
 [![Glama MCPize Server](https://glama.ai/mcp/servers/webinstudio-plugins/webin-mcpize-intel-server/badges/score.svg)](https://glama.ai/mcp/servers/webinstudio-plugins/webin-mcpize-intel-server)
 
-1. **[Flagship Standalone SEC EDGAR API (`v1.0.0`)](https://webinstudio-sec-edgar-api.thenthenthen.workers.dev/)** — `6` paid US SEC EDGAR endpoints + `6` free previews + `POST /mcp` · RapidAPI #6 · Zero.xyz (`8` URLs) · Polar `$19/mo` All-Access compatible.
-2. **[Webin x402 Paid MCP Intelligence Gateway (`v2.9.0`)](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway)** — Cloudflare Workers Streamable HTTP & Stdio MCP Server: **`46` Paid Base Mainnet USDC APIs (`$0.001–$0.04`) · `46` Free Previews · `19` Grade-A MCP Tools · Zero.xyz (`46` URLs) · `HOL Verified` · `28+` PayAPI Market Verified · `136/136` x402scan · Official MCP Registry**.
-3. **[MCPize Dual-Rail Storefront (`webin-mcpize-intel-server`, `v2.8.0`)](https://mcpize.com/mcp/webin-intelligence-security-suite)** — 1-click Claude Desktop / Cursor / Windsurf install (`$0/$9/$29/$79/mo` Stripe + Base USDC, 21 Grade-A MCP tools).
+1. **[Flagship Standalone SEC EDGAR API (`v1.0.0`)](https://webinstudio-sec-edgar-api.thenthenthen.workers.dev/)** — `6` paid US SEC EDGAR endpoints + `6` free previews + `POST /mcp` · Official MCP Registry `io.github.webinstudio-plugins/sec-edgar-mcp@1.0.0` · RapidAPI #6 · [MCPize #2 (`$0/$19/$49/$149`)](https://mcpize.com/mcp/sec-edgar-insider-13f-gaap) · [MCP Marketplace `Approved 8.0`](https://mcp-marketplace.io/server/webin-sec-edgar-form-4-insider-trading-13f-gaap-mcp) · Zero.xyz (`8` URLs) · Polar `$19/mo` All-Access compatible.
+2. **[Flagship Standalone US FDA & ClinicalTrials.gov v2 API (`v1.0.0`)](https://webinstudio-fda-clinical-api.thenthenthen.workers.dev/)** — `6` paid US FDA/ClinicalTrials endpoints + `6` free previews + `POST /mcp` · Official MCP Registry `io.github.webinstudio-plugins/fda-clinical-mcp@1.0.0` · RapidAPI #7 · [MCPize #3](https://mcpize.com/mcp/us-fda-clinical-trials-biotech-mcp) · [MCP Marketplace `Approved 8.0`](https://mcp-marketplace.io/server/webin-us-fda-drug-approvals-safety-clinicaltrials-mcp) · Zero.xyz (`8` URLs) · Polar `$19/mo` All-Access compatible.
+3. **[Webin x402 Paid MCP Intelligence Gateway (`v2.9.0`)](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway)** — Cloudflare Workers Streamable HTTP & Stdio MCP Server: **`46` Paid Base Mainnet USDC APIs (`$0.001–$0.04`) · `46` Free Previews · `19` Grade-A MCP Tools · Official MCP Registry `io.github.webinstudio-plugins/x402-intelligence-gateway@2.9.0` · Zero.xyz (`46` URLs) · `HOL Verified` · `28+` PayAPI Market Verified · `136/136` x402scan**.
+4. **[MCPize Dual-Rail Storefront (`webin-mcpize-intel-server`, `v2.8.0`)](https://mcpize.com/mcp/webin-intelligence-security-suite)** — 1-click Claude Desktop / Cursor / Windsurf install (`$0/$9/$29/$79/mo` Stripe + Base USDC, 21 Grade-A MCP tools · Official MCP Registry `io.github.webinstudio-plugins/webin-mcpize-intel-server@2.8.0`).
 
-- **1-Click MCP Starter Kits:** [webin-mcp-starter-kits](https://github.com/webinstudio-plugins/webin-mcp-starter-kits)
+- **1-Click MCP Starter Kits + FDA Biotech Tracker:** [webin-mcp-starter-kits](https://github.com/webinstudio-plugins/webin-mcp-starter-kits)
 - **Product Catalog & Docs:** [webinstudio-plugins.github.io/webin-studio-products/](https://webinstudio-plugins.github.io/webin-studio-products/)
 - Contact: `support@webinstudio.co.kr`
