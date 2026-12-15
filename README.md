@@ -35,9 +35,14 @@
 
 > **Instant Free 25-Call Cross-Gateway Trial Key (Zero Signup · Zero Credit Card):** Mint one HMAC-signed `WEBIN_TRIAL_...` key via `curl -X POST https://webinstudio-georisk-weather-api.thenthenthen.workers.dev/v1/trial-key` (or 1-click inside any of our 14 live playgrounds) and immediately unlock **all 112 paid `/v1/*` APIs & MCP tools across all 12 Cloudflare edge gateways** for 24 hours.
 
-### ⚡ 10-Second All-Access MCP Bridge & 1-Click Postman Collection (Zero Dependencies)
-Connect **all 12 live gateways (112 commercial APIs)** inside **Claude Desktop, Cursor, Windsurf, Cline, or Claude Code** via ONE local stdio MCP bridge that auto-provisions your free 25-call `WEBIN_TRIAL_...` key on first run:
-- **Unified MCP Bridge (`Node.js 20+` & `Python 3.9+`, zero `npm`/`pip` deps):** [`webin-mcp-bridge/`](https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/webin-mcp-bridge) — 13 flagship composite read-only tools across SEC, FDA, KYB/OFAC, GovCon, CVE/KEV, Fed Liquidity, Domain/BGP, OSS Supply Chain, AI Citation Verifier, Web ASM Tech-Stack, GeoRisk & AI/SaaS Intel.
+### ⚡ 10-Second All-Access MCP Bridge (`uvx webin-mcp` LIVE on PyPI!) & 1-Click Postman Collection
+Connect **all 12 live gateways (112 commercial APIs)** inside **Claude Desktop, Cursor, Windsurf, Cline, or Claude Code** in **1 command** — auto-provisions your free 25-call `WEBIN_TRIAL_...` key on first run:
+```bash
+uvx webin-mcp
+# or: pip install webin-mcp && webin-mcp
+```
+- **PyPI Official Package (`v1.0.0` · Zero Dependencies · OIDC Verified):** [`https://pypi.org/project/webin-mcp/`](https://pypi.org/project/webin-mcp/) · **Official MCP Registry (`14/14` Live):** [`io.github.webinstudio-plugins/webin-all-access-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=webinstudio)
+- **Source & Node.js Bridge (`Node.js 20+` & `Python 3.9+`):** [`webin-mcp-bridge/`](https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/webin-mcp-bridge) — 13 flagship composite read-only tools across SEC, FDA, KYB/OFAC, GovCon, CVE/KEV, Fed Liquidity, Domain/BGP, OSS Supply Chain, AI Citation Verifier, Web ASM Tech-Stack, GeoRisk & AI/SaaS Intel.
 - **1-Click Postman v2.1 Collection (31 Requests · All 12 Gateways · Auto-Trial Pre-Request Script):** [`webin-studio-112-apis.postman_collection.json`](https://raw.githubusercontent.com/webinstudio-plugins/webin-mcp-starter-kits/main/webin-studio-112-apis.postman_collection.json)
 - **Glama Verified MCP Directory (`13/13` Connectors at `100%` Discovery Score):** [Explore on Glama →](https://glama.ai/mcp/connectors?query=webinstudio) · [Upgrade to `$19/mo` All-Access Pro (10,000 calls/mo) →](https://buy.polar.sh/polar_cl_97McTbxJFyqKeW2kDPBGeaOxA2OtVDEKLjIZ00KV52K)
 
